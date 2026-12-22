@@ -28,7 +28,7 @@ int main()
    int a = 5, b = 3;
    cout<<"a + b = "<<a+b<<endl;
    cout<<"\na - b = "<<a-b;
-   cout<<"\na * b = "<<a*b;
-   cout<<"\na / b = "<<a/b;
+   co/ b = "<<a/b;
    cout<<"\na \% b = "<<a%b<<endl;//Chia lấy phần dư 
-}
+}ut<<"\na * b = "<<a*b;
+   cout<<"\na 

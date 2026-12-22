@@ -1,0 +1,5 @@
+Bùi Văn Lộc;CNTT 20-04;10.0
+Nguyễn Việt Nhật;CNTT 20-04;3.0
+Vũ Nam Cao;CNTT 20-01;7.0
+
+Nguyen Ai Quoc;CNTT 20-01;10.0
