@@ -1,0 +1,17 @@
+E01 LOI
+E02 LOI
+E03 LOI
+E04 LOI
+
+===== THONG KE TONG HOP =====
+Nguong tai cao H: 40.0 gio
+So dong hop le: 0
+So dong loi: 4
+Tong so gio su dung: 0.00 gio
+Tong so lan bao loi: 0
+Khong co du lieu hop le de tinh trung binh va min/max.
+So may theo trang thai:
+  - Can bao tri: 0
+  - Tai cao: 0
+  - It dung: 0
+  - Binh thuong: 0

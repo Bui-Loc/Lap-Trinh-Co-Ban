@@ -1,0 +1,27 @@
+M01 | 32.5 | 38.7% | Binh thuong
+M02 | 41.0 | 48.8% | Tai cao
+M03 | 9.5 | 11.3% | It dung
+M04 | 60.0 | 71.4% | Can bao tri
+M05 | 40.0 | 47.6% | Tai cao
+M06 LOI
+M07 | 10.0 | 11.9% | Can bao tri
+M08 LOI
+M09 | 12.5 | 14.9% | Binh thuong
+M10 | 39.9 | 47.5% | Tai cao
+M11 LOI
+M12 | 0.0 | 0.0% | It dung
+
+===== THONG KE TONG HOP =====
+Nguong tai cao H: 36.0 gio
+So dong hop le: 9
+So dong loi: 3
+Tong so gio su dung: 245.40 gio
+Trung binh so gio moi may: 27.27 gio
+Tong so lan bao loi: 22
+May dung nhieu nhat: M04 (60.0 gio)
+May dung it nhat: M12 (0.0 gio)
+So may theo trang thai:
+  - Can bao tri: 2
+  - Tai cao: 3
+  - It dung: 2
+  - Binh thuong: 2
